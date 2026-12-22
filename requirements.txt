@@ -1,0 +1,10 @@
+groq>=0.13
+langchain-core>=0.3
+langchain-huggingface>=0.1
+langchain-text-splitters>=0.3
+numpy>=1.26
+pypdf>=5.0
+python-dotenv>=1.0
+requests>=2.32
+sentence-transformers>=3.3
+streamlit>=1.41
